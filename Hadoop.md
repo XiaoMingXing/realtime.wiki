@@ -1,6 +1,8 @@
 # Hadoop 3 configuration
-
+## HDFS
 https://hadoop.apache.org/docs/r3.0.0/hadoop-project-dist/hadoop-hdfs/hdfs-default.xml
+## YARN
+https://hadoop.apache.org/docs/r3.0.0/hadoop-yarn/hadoop-yarn-common/yarn-default.xml
 
 # Hadoop ports need to open:
 
