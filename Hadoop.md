@@ -1,3 +1,7 @@
+# Hadoop 3 configuration
+
+https://hadoop.apache.org/docs/r3.0.0/hadoop-project-dist/hadoop-hdfs/hdfs-default.xml
+
 # Hadoop ports need to open:
 
 https://kb.informatica.com/h2l/HowTo%20Library/1/0959-Configuring_Ports_for_IDL-DIH-EIC-BDM_Deployment_H2L.pdf
